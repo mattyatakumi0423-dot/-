@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ランダム数字ボタン</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>ランダムで1〜10の数字を表示</h1>
+  <button onclick="showRandomNumber()">数字を出す！</button>
+  <p id="result"></p>
+
+  <script>
+    function showRandomNumber() {
+      const randomNum = Math.floor(Math.random() * 10) + 1;
+      document.getElementById("result").textContent = `出た数字は: ${randomNum}`;
+    }
+  </script>
+</body>
+</html>
